@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "F.S.Kh",
+    "slug": "fskh-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.fskh.app"
+    },
+    "ios": {
+      "bundleIdentifier": "com.fskh.app"
+    }
+  }
+}
