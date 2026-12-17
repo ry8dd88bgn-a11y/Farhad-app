@@ -1,14 +1,19 @@
 {
   "expo": {
     "name": "F.S.Kh",
-    "slug": "fskh-app",
+    "slug": "f-s-kh",
     "version": "1.0.0",
     "orientation": "portrait",
     "android": {
-      "package": "com.fskh.app"
+      "package": "com.f.s.kh"
     },
     "ios": {
-      "bundleIdentifier": "com.fskh.app"
+      "bundleIdentifier": "com.f.s.kh"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "1f05844c-e572-4290-91a4-ee876bc70a0f"
+      }
     }
   }
 }
