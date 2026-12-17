@@ -5,8 +5,18 @@
     "owner": "fskhs-team",
     "version": "1.0.0",
     "orientation": "portrait",
+    "icon": "https://githubusercontent.com",
+    "splash": {
+      "image": "https://githubusercontent.com",
+      "resizeMode": "contain",
+      "backgroundColor": "#F1F6FF"
+    },
     "android": {
-      "package": "com.f.s.kh"
+      "package": "com.f.s.kh",
+      "adaptiveIcon": {
+        "foregroundImage": "https://githubusercontent.com",
+        "backgroundColor": "#174EA6"
+      }
     },
     "ios": {
       "bundleIdentifier": "com.f.s.kh"
