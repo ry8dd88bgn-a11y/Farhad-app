@@ -5,16 +5,16 @@
     "owner": "fskhs-team",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./icon.png",
+    "icon": "./IMG_2845.jpeg",
     "splash": {
-      "image": "./icon.png",
+      "image": "./IMG_2845.jpeg",
       "resizeMode": "contain",
       "backgroundColor": "#F1F6FF"
     },
     "android": {
       "package": "com.f.s.kh",
       "adaptiveIcon": {
-        "foregroundImage": "./icon.png",
+        "foregroundImage": "./IMG_2845.jpeg",
         "backgroundColor": "#174EA6"
       }
     },
